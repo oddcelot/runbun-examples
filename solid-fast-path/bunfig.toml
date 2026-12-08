@@ -1,0 +1,4 @@
+# Bun's HTML dev server (`bun index.html`) compiles Solid's JSX with this
+# plugin. The playground's fast path doesn't need it: it has Solid's compiler.
+[serve.static]
+plugins = ["./solid-plugin.ts"]
