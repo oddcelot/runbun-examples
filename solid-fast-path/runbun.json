@@ -1,0 +1,9 @@
+{
+  "$schema": "https://runbun.dev/schema/runbun.json",
+  // A page with no server: run it without an install, whatever the reader's
+  // Fast path toggle says. Packages come from esm.sh.
+  "fastPath": true,
+  // Nothing runs that would print there.
+  "panels": { "console": false },
+  "open": ["src/App.tsx", "index.html"]
+}

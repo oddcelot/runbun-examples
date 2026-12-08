@@ -1,0 +1,8 @@
+{
+  "$schema": "../example.schema.json",
+  "name": "Solid 2, no install",
+  "description": "The fast path: packages from esm.sh through an import map, no bun install",
+  "kind": "example",
+  "order": 6.3,
+  "tags": ["Solid"]
+}
