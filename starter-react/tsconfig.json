@@ -5,6 +5,7 @@
     "module": "Preserve",
     "moduleResolution": "bundler",
     "jsx": "react-jsx",
+    "types": ["bun", "react"],
     "strict": true,
     "noEmit": true,
     "allowImportingTsExtensions": true,
