@@ -6,7 +6,8 @@
     "dev": "nuxt dev --no-fork"
   },
   "dependencies": {
-    "nuxt": "^4.6.4",
+    "@nuxt/devtools": "^4.3.0",
+    "nuxt": "^4.7.1",
     "vue": "^3.5.46"
   },
   "overrides": {
